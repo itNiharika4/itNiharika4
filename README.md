@@ -23,7 +23,10 @@
 
 <p align="center">
 I am an M.S. student in Genetic Engineering &amp; Biotechnology at the University of Rajshahi, Bangladesh, working where wet-lab molecular biology meets computational structural biology.<br/>
-My undergraduate thesis took a PET-degrading &alpha;/&beta; hydrolase from <i>Comamonas testosteroni</i> from <i>in silico</i> characterisation, through homology modelling and molecular docking, to cloning in pET-21(a+) for expression in <i>E. coli</i> BL21(DE3).
+My undergraduate thesis took a PET-degrading &alpha;/&beta; hydrolase from <i>
+
+  Wastewater Bacterium
+</i> from <i>in silico</i> characterisation, through homology modelling and molecular docking, to cloning in pET-21(a+) for expression in <i>E. coli</i> BL21(DE3).
 </p>
 
 <br/>
