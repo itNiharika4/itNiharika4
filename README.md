@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <p align="center"><img src="banner.svg" width="50%"/></p>
+  <p align="center"><img src="banner.svg" width="70%"/></p>
 </p>
 
 <!-- Animated tagline -->
