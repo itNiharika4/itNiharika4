@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-Israt Tamanna Niharika
+  <p align="center"><img src="banner.svg" width="50%"/></p>
 </p>
 
 <!-- Animated tagline -->
