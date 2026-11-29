@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-type=waving&color=0:0F766E,50:155E75,100:6D28D9&height=210&section=header&text=Israt%20Tamanna%20Niharika&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Genetic%20Engineering%20%26%20Biotechnology%20%7C%20University%20of%20Rajshahi&descSize=16&descAlignY=56&animation=fadeIn" width="100%" alt="Israt Tamanna Niharika"/>
+Israt Tamanna Niharika
 </p>
 
 <!-- Animated tagline -->
