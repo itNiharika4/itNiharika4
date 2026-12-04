@@ -76,9 +76,9 @@ My undergraduate thesis took a PET-degrading &alpha;/&beta; hydrolase from <i>
 
 | Role | Where | When |
 |:--|:--|:--:|
-| **Undergraduate thesis researcher**, PET hydrolase characterisation & vector construction | Dept. of Genetic Engineering & Biotechnology, University of Rajshahi | 2025–2026 |
-| **Research intern**, DNA work, transformation, protein purification, HPLC assays | Molecular Biology and Protein Science Laboratory (MBPSL), University of Rajshahi | Ongoing |
-| **Computational biology researcher**, *PTEN* nsSNP analysis in autism spectrum disorder |         | 2023–present |
+| **Undergraduate thesis researcher**, PET hydrolase In silico characterisation & vector construction | Dept. of Genetic Engineering & Biotechnology, University of Rajshahi | 2025-2026 |
+| **Research intern**, DNA work, transformation, protein purification, HPLC assays | Molecular Biology and Protein Science Laboratory (MBPSL), University of Rajshahi | 2025 |
+| **Computational biology researcher**, *PTEN* nsSNP analysis in autism spectrum disorder |         | 2024–2025 |
 
 ---
 
