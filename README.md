@@ -114,7 +114,6 @@ My undergraduate thesis took a PET-degrading &alpha;/&beta; hydrolase from <i>
 <h2 align="center">🌱 Leadership & mentoring</h2>
 
 - **Head, Research & Innovation Committee, HG-Omics** (University of Rajshahi). I lead the committee that plans the organisation's research activities and introduces new biology students to framing questions, reading the literature and presenting findings.
-- **Peer research mentor** (2025–present). I guide final-year students through thesis planning, wet-lab protocols and bioinformatics tools.
 - **Training:** SciensPur Cell Biology (2024) and Molecular Genetics (2023), Lakshmi Mittal and Family South Asian Institute, Harvard University; hands-on Computer-Aided Drug Design training, ABCD Laboratory.
 
 ---
